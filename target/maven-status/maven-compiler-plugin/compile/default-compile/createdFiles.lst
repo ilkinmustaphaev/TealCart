@@ -1,0 +1,7 @@
+com\ecommerce\backend\service\impl\ProductServiceImpl.class
+com\ecommerce\backend\config\DataInitializer.class
+com\ecommerce\backend\repository\ProductRepository.class
+com\ecommerce\backend\EcommerceBackendApplication.class
+com\ecommerce\backend\entity\Product.class
+com\ecommerce\backend\controller\ProductController.class
+com\ecommerce\backend\service\ProductService.class
